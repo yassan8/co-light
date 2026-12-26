@@ -1,0 +1,18 @@
+{
+  "name": "co-light",
+  "version": "0.1.0",
+  "revision": "a257e320af30a60a",
+  "sha256": {
+    "assets/a257e320af30a60a/main.js": "96c97d91c386b565587d1c9ee71184a3f98571cd02848a77ed2ca20695042da3",
+    "assets/a257e320af30a60a/main.css": "fb566e5136fb9cab4fcdc0b91588e0668ae84043d74467e028ff7694ccb525f0",
+    "assets/a257e320af30a60a/worker.js": "357eeb04444a7713b40f39d9b774a59ac53ac7555a7b92a0d23f7b542073a398",
+    "assets/a257e320af30a60a/base.css": "26b729c7514ac7ce1046d5f69304854c97e4e0e4dd132c588ceffb3ab2b73fc7",
+    "assets/a257e320af30a60a/dark.css": "c590a76c6b360d1fdb234671c60ae2a97a5ccf38beab98d03682937bfe14d04f",
+    "assets/a257e320af30a60a/icon.svg": "4f5e459fab77c37841431faed1200fb031f4d979c966132ff165d343267ff821",
+    "assets/a257e320af30a60a/co_light_bg.wasm": "bcb6c0fa4621c61afe941308d4a76446fac0e292a9f2382cee2158da593c5175",
+    "index.html": "b31d3f8f21491ab10e54133a3a08fb2ea8ef480749be78b5dfbe18931d645df9",
+    "third-party.txt": "e82d096c8ccf4414ea49781ae65f730c4cc77422718fef010554ee88ceb22607",
+    "README.md": "d308ace2944ad29b84991bf03de21ea3f25541789bbd3d64f488c6aa19367121",
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
